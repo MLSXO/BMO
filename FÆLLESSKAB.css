@@ -1,0 +1,91 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
+body{
+    margin: 0;
+    background-color: #E3D5BF;
+    font-family: 'Kalam', cursive;
+    color: #000000;
+}
+#fællesskab {
+    text-align: center;
+    padding: 60px 10%;
+    background-color: #E3D5BF;
+}
+#fællesskab h1{
+    color:#C86136;
+    font-size: 48px;
+}
+#fællesskab h2{
+    color:#C86136;
+    font-size: 32px;
+}
+#fællesskab p{
+    font-size: 20px;
+}
+#forslag{
+    background-color: #7D4920;
+    padding: 60px 10%;
+}
+#forslag h2{
+    color: #E3D5BF;
+    text-align: center;
+font-size: 36px;
+}
+#form-forslag{
+    display: flex;
+    flex-direction: column;
+    gap: 15px;
+    background-color: #E3D5BF;
+    padding: 30px;
+    border-radius: 15px;
+    max-width: 500px;
+    margin: auto;
+}
+#form-forslag input{
+    padding: 12px;
+    border-radius: 8px;
+    font-family: 'Kalam', cursive;
+    font-size: 16px;
+    border:1px solid #7D4920;
+
+}
+#form-forslag textarea{
+    padding: 12px;
+    border-radius: 8px;
+    font-family: 'Kalam', cursive;
+    font-size: 16px;
+    border:1px solid #7D4920;
+    height: 100px;
+}
+#form-forslag label{
+    color:#7D4920;
+    font-size: 20px;
+    font-weight: 700;
+}
+#form-forslag button{
+    background-color: #C86136;
+    color: white;
+    font-family: 'Kalam', cursive;
+    font-size: 20px;
+    padding: 15px;
+    border-radius: 10px;
+    border: none;
+    cursor: pointer;
+}
+#afslutning{
+    background-color: #E3D5BF;
+    text-align: center;
+    padding: 40px;
+}
+#afslutning h2{
+    color: #C86136;
+    font-size: 32px;
+}
+#afslutning p{
+    font-size: 20px;
+}
+#besked {
+color: #7D4920;
+    text-align: center;
+    font-size: 20px;
+    font-weight: 700;
+}

@@ -1,10 +1,50 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="da">
 <head>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <meta charset="UTF-8">
-    <title>Title</title>
+    <title>Fællesskab</title>
+    <link rel="stylesheet" href="FÆLLESSKAB.css">
+
 </head>
 <body>
+<main>
+    <section id="fællesskab">
+    <h1>Fællesskab</h1>
+        <h2>Hjælp os med at finde den bedste BMO!</h2>
+        <p>Kender du et bageri eller en cafe, som serverer
+            en fantastisk BMO? Hvis ja, så forslå det her!
+        </p>
+    </section>
 
+
+
+    <section id="forslag">
+    <h2>Send os et forslag</h2>
+        <form id="form-forslag">
+            <label for="navn">Dit navn</label>
+            <input type="text" id="navn" placeholder="Indtast dit navn" required>
+            <label for="sted">Navn på bageri/cafe</label>
+            <input type="text" id="sted" placeholder="Navnet på stedet" required>
+            <label for="by">By</label>
+            <input type="text" id="by" placeholder="Hvor ligger stedet?" required>
+            <label for="forslag-sted">Hvorfor lige der?</label>
+            <textarea id="forslag-sted" placeholder="Hvorfor skal vi besøge stedet?" required></textarea>
+            <button type="submit">Send forslag</button>
+            <p id="besked"></p>
+        </form>
+    </section>
+
+    <section id="afslutning">
+    <h2>Sammen kan vi finde Danmarks bedste BMO!</h2>
+        <p>Tak for at være en del af vores fællesskab</p>
+    </section>
+
+
+
+
+
+</main>
+<script src="FÆLLESSKAB.js"></script>
 </body>
 </html>
