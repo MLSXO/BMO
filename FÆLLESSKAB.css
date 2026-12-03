@@ -1,28 +1,79 @@
+
+/* nav/header links:
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_justify-content.php
+https://www.w3schools.com/cssref/css3_pr_gap.php
+https://www.w3schools.com/howto/howto_js_sticky_header.asp
+ */
+.logo{
+    width: 250px;
+    height: auto;
+}
+
+header{
+    background-color: #E8D5BC;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    position: sticky;
+    top: 0;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 1000;
+}
+
+nav a:hover {
+    color: white;
+}
+/*
+https://www.w3schools.com/css/css_navbar_horizontal.asp
+ */
+nav a.aktiv{
+    color: saddlebrown;
+    text-decoration: underline;
+}
+
+
+
 @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
 body{
     margin: 0;
     background-color: #E3D5BF;
-    font-family: 'Kalam', cursive;
-    color: #000000;
+    font-family: "segoe print", cursive;
 }
 #fællesskab {
     text-align: center;
-    padding: 60px 10%;
-    background-color: #E3D5BF;
+    padding-top: 50px;
+    padding-bottom: 50px;
+    background-color: saddlebrown;
 }
 #fællesskab h1{
-    color:#C86136;
+    color:#E05726;
     font-size: 48px;
 }
 #fællesskab h2{
-    color:#C86136;
+    color:#E8D5BC;
     font-size: 32px;
 }
 #fællesskab p{
     font-size: 20px;
+    color: #E8D5BC;
 }
 #forslag{
-    background-color: #7D4920;
+    background-color: #E8D5BC;
     padding: 60px 10%;
 }
 #forslag h2{
@@ -34,7 +85,7 @@ font-size: 36px;
     display: flex;
     flex-direction: column;
     gap: 15px;
-    background-color: #E3D5BF;
+    background-color: saddlebrown;
     padding: 30px;
     border-radius: 15px;
     max-width: 500px;
@@ -43,7 +94,7 @@ font-size: 36px;
 #form-forslag input{
     padding: 12px;
     border-radius: 8px;
-    font-family: 'Kalam', cursive;
+    font-family: "segoe print", cursive;
     font-size: 16px;
     border:1px solid #7D4920;
 
@@ -51,20 +102,20 @@ font-size: 36px;
 #form-forslag textarea{
     padding: 12px;
     border-radius: 8px;
-    font-family: 'Kalam', cursive;
+    font-family: "segoe print", cursive;
     font-size: 16px;
     border:1px solid #7D4920;
     height: 100px;
 }
 #form-forslag label{
-    color:#7D4920;
+    color:#E8D5BC;
     font-size: 20px;
     font-weight: 700;
 }
 #form-forslag button{
-    background-color: #C86136;
+    background-color: #E05726;
     color: white;
-    font-family: 'Kalam', cursive;
+    font-family: "segoe print", cursive;
     font-size: 20px;
     padding: 15px;
     border-radius: 10px;
@@ -72,20 +123,49 @@ font-size: 36px;
     cursor: pointer;
 }
 #afslutning{
-    background-color: #E3D5BF;
+    background-color: saddlebrown;
     text-align: center;
     padding: 40px;
 }
 #afslutning h2{
-    color: #C86136;
+    color: #E05726;
     font-size: 32px;
 }
 #afslutning p{
     font-size: 20px;
+    color: #E8D5BC;
 }
 #besked {
 color: #7D4920;
     text-align: center;
     font-size: 20px;
     font-weight: 700;
+}
+
+.Insta{
+    width: 40px;
+    height: auto;
+}
+
+.foot{
+    text-decoration: none;
+    background-color: #E8D5BC;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.foot p{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 1rem;
+}
+.foot h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 1.5rem;
 }
