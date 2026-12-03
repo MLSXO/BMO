@@ -1,0 +1,154 @@
+@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
+body {
+    margin: 0;
+    background-color: #E3D5BF;
+    font-family: 'Kalam', cursive;
+    color: #000000;
+}
+
+main section {
+    padding: 60px 10%;
+}
+
+main h1 {
+    font-size: 48px;
+    color: #C86136;
+}
+
+main h2 {
+    font-size: 36px;
+    color: #C86136;
+}
+
+main p {
+    font-size: 20px;
+    line-height: 1.6;
+}
+#om-os {
+    display: flex;
+    align-items: center;
+    gap: 40px;
+    background-color: #E3D5BF;
+}
+
+.om-os-tekst {
+    flex: 1;
+}
+
+#om-os img {
+    width: 40%;
+    border-radius: 15px;
+}
+#nævnt-i {
+    background-color: #7D4920;
+    text-align: center;
+}
+
+#nævnt-i h2 {
+    color: #E3D5BF;
+}
+
+.medier {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    gap: 40px;
+    flex-wrap: wrap;
+}
+
+.medier a {
+    background-color: #E3D5BF;
+    padding: 20px;
+    border-radius: 10px;
+}
+
+.medier img {
+    width: 200px;
+    height: 80px;
+    object-fit: contain;
+
+}
+
+
+
+#fakta {
+    background-color: #E3D5BF;
+    text-align: center;
+}
+
+.fakta-container {
+    display: flex;
+    justify-content: center;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.fakta-kort {
+    background-color: #7D4920;
+    color: #E3D5BF;
+    padding: 30px;
+    border-radius: 15px;
+    flex: 1;
+}
+
+.fakta-kort h3 {
+    font-size: 40px;
+    margin: 0;
+}
+#kontakt {
+    background-color: #7D4920;
+    color: #E3D5BF;
+    text-align: center;
+}
+
+#kontakt h2 {
+    color: #E3D5BF;
+}
+
+#kontakt a {
+    display: inline-block;
+    background-color: #E3D5BF;
+    color: #7D4920;
+    padding: 15px 25px;
+    border-radius: 10px;
+    text-decoration: none;
+    font-weight: 700;
+}
+.kontakt-container a {
+    flex: 1;
+    max-width: 400px;
+    padding: 30px;
+    background-color: #E3D5BF;
+    color: #7D4920;
+    border-radius: 15px;
+    text-decoration: none;
+    text-align: center;
+    font-weight: 700;
+
+}
+@media (max-width: 768px) {
+    #om-os {
+        flex-direction: column;
+    }
+
+    #om-os img {
+        width: 100%;
+    }
+
+    .fakta-container {
+        flex-direction: column;
+    }
+
+    .medier {
+        flex-direction: column;
+    }
+    .kontakt-container {
+        flex-direction: column;
+        align-items: stretch;
+    }
+
+    .kontakt-container a {
+        max-width: none;
+        overflow-wrap: anywhere;
+    }
+}
