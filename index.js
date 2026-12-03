@@ -1,78 +1,41 @@
-import express from "express";
-
-const app = express();
-app.use(express.json());
 
 
-app.get("/BMO/Forside/bmo", (req, res) => {
-    mysqlConnection.query(
-        `
-            SELECT *
-            FROM anmeldelser
-            ORDER BY bmo_score DESC
-                LIMIT 5;
-        `,
-        (error, results) => {
-            res.json(results);
-        }
-    );
-});
-
-app.get("/BMO/Forside/kit", (req, res) => {
-    mysqlConnection.query(
-        `
-        SELECT *
-        FROM anmeldelser
-        ORDER BY kit_score DESC
-        LIMIT 5;
-        `,
-        (error, results) => {
-            res.json(results);
-        }
-    );
-});
 
 
-const bmo_community = client.db("bmo_community");
 
-app.post("/community/forslag", (req, res) => {
+function fetchBMO() {
+    fetch("http://localhost:3000/BMO/Forside/bmo")
+        .then(response => response.json())
+        .then(data => {
+            const list = document.getElementById("topBMO");
 
-    const forslag = {
-        brugernavn: req.body.brugernavn,
-        bageri_navn: req.body.bageri_navn,
-        kommentar: req.body.kommentar,
-        godkendt: false
-    };
+            for (let i = 0; i < 5; i++) {
+                const li = document.createElement("li");
 
-    bmo_community.collection("forslag")
-        .insertOne(forslag)
-        .then(results => {
-            res.json(results);
-        }) // Taget fra pokemon-scouting opgave
-        .catch(error => {
-            res.send(error.message);
-        });
-});
+                li.textContent = data[i].navn + " - " + data[i].bmo_score;
 
-app.get("/chartdata", (req, res) => {
-    connection.query(
-        `SELECT bagerier.navn, anmeldelser.bmo_score, anmeldelser.kit_score
-         FROM anmeldelser
-         JOIN bagerier
-         ON anmeldelser.bageri_id = bagerier.bageri_id`,
-        (error, results) => {
-            if (error) {
-                return res.status(500).send(error.message);
+                list.appendChild(li);
             }
-            res.send(results);
-        }
-    );
-});
+        });
+}
+
+fetchBMO();
 
 
-app.listen(3000, () => {
-    console.log("API running on port 3000");
-});
-// SLUT - Taget fra pokemon-scouting opgave
+function fetchKIT() {
+    fetch("http://localhost:3000/BMO/Forside/kit")
+        .then(response => response.json())
+        .then(data => {
+            const list = document.getElementById("topKIT");
 
+            for (let i = 0; i < 5; i++) {
+                const li = document.createElement("li");
 
+                li.textContent = data[i].navn + " - " + data[i].kit_score;
+
+                list.appendChild(li);
+            }
+        });
+}
+
+fetchKIT();
