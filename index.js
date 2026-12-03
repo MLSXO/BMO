@@ -54,6 +54,22 @@ app.post("/community/forslag", (req, res) => {
         });
 });
 
+app.get("/chartdata", (req, res) => {
+    connection.query(
+        `SELECT bagerier.navn, anmeldelser.bmo_score, anmeldelser.kit_score
+         FROM anmeldelser
+         JOIN bagerier
+         ON anmeldelser.bageri_id = bagerier.bageri_id`,
+        (error, results) => {
+            if (error) {
+                return res.status(500).send(error.message);
+            }
+            res.send(results);
+        }
+    );
+});
+
+
 app.listen(3000, () => {
     console.log("API running on port 3000");
 });
