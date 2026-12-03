@@ -1,0 +1,6 @@
+# JetBrains
+.idea/
+# Environment variables
+.env
+.env.*
+!.env.example
