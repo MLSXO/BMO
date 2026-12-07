@@ -7,8 +7,8 @@ import cors from "cors";
 const mysqlConnection = mysql.createConnection({
     host: "localhost",
     user: "root",
-    password: "",
-    database: "bmo"
+    password: "9k6-8r4-7y6",
+    database: "bmo",
 });
 
 const connection = mysqlConnection;

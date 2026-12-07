@@ -4,31 +4,34 @@
     <meta charset="UTF-8">
     <title>Bollemap</title>
     <link rel="stylesheet" href="Bollemap.css">
+    <!-- link til chart https://www.chartjs.org/docs/latest/getting-started/#create-a-chart -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+    <script src="index.js" defer></script>
 </head>
 <body>
 <header>
-    <!-- link til chart https://www.chartjs.org/docs/latest/getting-started/#create-a-chart -->
-    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
-    <script src="BMO_Backend.js"></script>
 
 
-    <a href="BMO_FORSIDE_FRONTEND.html">
+
+    <a href="index.html">
         <img src="Pics/bmo.png"
              class="logo">
     </a>
-    <h2>BMO-score vs KIT-score</h2>
 
-    <canvas id="bmoChart"></canvas>
 
 
 
     <nav>
-        <a href="BMO_FORSIDE_FRONTEND.html">Forside</a>
+        <a href="index.html">Forside</a>
         <a href="BMO_BOLLEMAP_Frontend.html" class="aktiv">Bollemap</a>
         <a href="BMO_FÆLLESSKAB_Frontend.html">Fællesskab</a>
         <a href="BMO_OM%20OS_Frontend.html">Om os</a>
     </nav>
 </header>
+
+
+
+
 
 <div class="map">
      <h1>Bollemappet</h1>
@@ -39,6 +42,8 @@
 <div class="graf">
     <h1>Graf</h1>
     <p>Her kan du sammenligne vores anmeldelser med dem fra andre BMO-entusiaster</p>
+    <h2>BMO-score vs KIT-score</h2>
+    <canvas id="bmoChart"></canvas>
 </div>
 
 <div class="topten">
