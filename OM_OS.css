@@ -1,8 +1,57 @@
+
+/* nav/header links:
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_justify-content.php
+https://www.w3schools.com/cssref/css3_pr_gap.php
+https://www.w3schools.com/howto/howto_js_sticky_header.asp
+ */
+.logo{
+    width: 250px;
+    height: auto;
+}
+
+header{
+    background-color: #E8D5BC;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    position: sticky;
+    top: 0;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 1000;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/*
+https://www.w3schools.com/css/css_navbar_horizontal.asp
+ */
+nav a.aktiv{
+    color: saddlebrown;
+    text-decoration: underline;
+}
+
 @import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
 body {
     margin: 0;
     background-color: #E3D5BF;
-    font-family: 'Kalam', cursive;
+    font-family: "segoe print", cursive;
     color: #000000;
 }
 
@@ -12,12 +61,12 @@ main section {
 
 main h1 {
     font-size: 48px;
-    color: #C86136;
+    color: #E05726;
 }
 
 main h2 {
     font-size: 36px;
-    color: #C86136;
+    color: #E05726;
 }
 
 main p {
@@ -28,7 +77,7 @@ main p {
     display: flex;
     align-items: center;
     gap: 40px;
-    background-color: #E3D5BF;
+    background-color: #E8D5BC;
 }
 
 .om-os-tekst {
@@ -40,12 +89,12 @@ main p {
     border-radius: 15px;
 }
 #nævnt-i {
-    background-color: #7D4920;
+    background-color: saddlebrown;
     text-align: center;
 }
 
 #nævnt-i h2 {
-    color: #E3D5BF;
+    color: #E05726;
 }
 
 .medier {
@@ -57,7 +106,7 @@ main p {
 }
 
 .medier a {
-    background-color: #E3D5BF;
+    background-color: #E8D5BC;
     padding: 20px;
     border-radius: 10px;
 }
@@ -72,7 +121,7 @@ main p {
 
 
 #fakta {
-    background-color: #E3D5BF;
+    background-color: #E8D5BC;
     text-align: center;
 }
 
@@ -84,30 +133,34 @@ main p {
 }
 
 .fakta-kort {
-    background-color: #7D4920;
-    color: #E3D5BF;
+    background-color: saddlebrown;
     padding: 30px;
     border-radius: 15px;
     flex: 1;
 }
 
+.fakta-kort p{
+    color: #E8D5BC;
+}
+
 .fakta-kort h3 {
     font-size: 40px;
     margin: 0;
+    color: #E05726;
 }
 #kontakt {
-    background-color: #7D4920;
-    color: #E3D5BF;
+    background-color: saddlebrown;
+    color: #E8D5BC;
     text-align: center;
 }
 
 #kontakt h2 {
-    color: #E3D5BF;
+    color: #E05726;
 }
 
 #kontakt a {
     display: inline-block;
-    background-color: #E3D5BF;
+    background-color: #E8D5BC;
     color: #7D4920;
     padding: 15px 25px;
     border-radius: 10px;
@@ -118,8 +171,8 @@ main p {
     flex: 1;
     max-width: 400px;
     padding: 30px;
-    background-color: #E3D5BF;
-    color: #7D4920;
+    background-color: #E8D5BC;
+    color: saddlebrown;
     border-radius: 15px;
     text-decoration: none;
     text-align: center;
@@ -151,4 +204,32 @@ main p {
         max-width: none;
         overflow-wrap: anywhere;
     }
+}
+
+.Insta{
+    width: 40px;
+    height: auto;
+}
+
+.foot{
+    text-decoration: none;
+    background-color: #E8D5BC;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.foot p{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 1rem;
+}
+.foot h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 1.5rem;
 }

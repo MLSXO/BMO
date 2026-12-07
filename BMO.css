@@ -1,7 +1,4 @@
-.logo{
-    width: 250px;
-    height: auto;
-}
+
 body{
     margin: 0;
 }
@@ -12,6 +9,10 @@ https://www.w3schools.com/cssref/css3_pr_justify-content.php
 https://www.w3schools.com/cssref/css3_pr_gap.php
 https://www.w3schools.com/howto/howto_js_sticky_header.asp
  */
+.logo{
+    width: 250px;
+    height: auto;
+}
 
 header{
     background-color: #E8D5BC;
@@ -42,9 +43,11 @@ nav a:hover {
     color: white;
 }
 
-nav a:active{
-    color: white;
-    background-color: transparent;
+/*
+https://www.w3schools.com/css/css_navbar_horizontal.asp
+ */
+nav a.aktiv{
+    color: saddlebrown;
     text-decoration: underline;
 }
 
@@ -120,20 +123,20 @@ https://www.w3schools.com/howto/howto_css_image_responsive.asp
 https://www.w3schools.com/css/css_display.asp
 https://www.w3schools.com/css/css_padding.asp
  */
-.Om h1{
-    font-family: "segoe print", cursive;
-    color: #E05726;
-    font-size: 2rem;
-    margin-top: 0;
-}
-
 .Om{
     background-color: saddlebrown;
     padding-top: 30px;
     margin-top: 0;
     padding-bottom: 60px;
     margin-bottom: 0;
+    padding-left: 40px;
+}
 
+.Om h1{
+    font-family: "segoe print", cursive;
+    color: #E05726;
+    font-size: 2rem;
+    margin-top: 0;
 }
 
 .Om p{
@@ -151,9 +154,7 @@ https://www.w3schools.com/css/css_padding.asp
     padding-bottom: 60px;
     margin-bottom: 0;
     text-align: right;
-    color: saddlebrown;
-    font-family: "segoe print", cursive;
-    font-size: 1.5rem;
+    padding-right: 40px;
 }
 .top h1{
     color: #E05726;
@@ -163,6 +164,8 @@ https://www.w3schools.com/css/css_padding.asp
 
 .top a{
     color: saddlebrown;
+    font-family: "segoe print", cursive;
+    font-size: 1.5rem;
 }
 
 .citat{
@@ -171,6 +174,7 @@ https://www.w3schools.com/css/css_padding.asp
     margin-top: 0;
     padding-bottom: 60px;
     margin-bottom: 0;
+    padding-left: 40px;
 }
 
 .citat h1{

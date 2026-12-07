@@ -1,0 +1,154 @@
+body{
+    margin: 0;
+}
+
+/* nav/header links:
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_justify-content.php
+https://www.w3schools.com/cssref/css3_pr_gap.php
+https://www.w3schools.com/howto/howto_js_sticky_header.asp
+ */
+
+.logo{
+    width: 250px;
+    height: auto;
+}
+
+header{
+    background-color: #E8D5BC;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 10px 30px;
+    position: sticky;
+    top: 0;
+}
+
+nav{
+    display: flex;
+    gap: 25px;
+}
+
+nav a {
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    text-decoration: none;
+    font-size: 1.5rem;
+    font-weight: 1000;
+}
+
+nav a:hover {
+    color: white;
+}
+
+/*
+https://www.w3schools.com/css/css_navbar_horizontal.asp
+ */
+nav a.aktiv{
+    color: saddlebrown;
+    text-decoration: underline;
+}
+
+.map{
+    background-color: saddlebrown;
+    padding-top: 30px;
+    margin-top: 0;
+    padding-bottom: 60px;
+    margin-bottom: 0;
+    text-align: left;
+    padding-left: 40px;
+}
+
+.map h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 2rem;
+}
+
+.map p{
+    color: #E8D5BC;
+    font-family: "segoe print", cursive;
+    font-size: 1rem;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+.graf{
+    background-color: #E8D5BC;
+    padding-top: 30px;
+    margin-top: 0;
+    padding-bottom: 60px;
+    margin-bottom: 0;
+    text-align: right;
+    padding-right: 40px;
+}
+
+.graf h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 2rem;
+}
+
+.graf p{
+    color: saddlebrown;
+    font-family: "segoe print", cursive;
+    font-size: 1rem;
+    line-height: 1.6;
+}
+
+.topten{
+    background-color: saddlebrown;
+    padding-top: 30px;
+    margin-top: 0;
+    padding-bottom: 60px;
+    margin-bottom: 0;
+    text-align: left;
+    padding-left: 40px;
+}
+
+.topten h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 2rem;
+}
+
+.topten p{
+    color: #E8D5BC;
+    font-family: "segoe print", cursive;
+    font-size: 1rem;
+    max-width: 900px;
+    line-height: 1.6;
+}
+
+
+
+
+.Insta{
+    width: 40px;
+    height: auto;
+}
+
+.foot{
+    text-decoration: none;
+    background-color: #E8D5BC;
+    border-bottom: 2px solid black;
+    border-top: 2px solid black;
+    display: flex;
+    justify-content: space-between;
+    padding: 20px 40px;
+    align-items: center;
+    text-align: center;
+}
+
+.foot p{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 1rem;
+}
+.foot h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 1.5rem;
+}
