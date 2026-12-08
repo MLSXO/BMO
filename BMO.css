@@ -162,10 +162,22 @@ https://www.w3schools.com/css/css_padding.asp
     font-size: 2rem;
 }
 
-.top a{
+.top p{
     color: saddlebrown;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
+}
+
+#topBMO{
+    font-size: 1.5rem;
+    font-family: "segoe print", cursive;
+    color: saddlebrown;
+}
+
+#topKIT{
+    font-size: 1.5rem;
+    font-family: "segoe print", cursive;
+    color: saddlebrown;
 }
 
 .citat{
