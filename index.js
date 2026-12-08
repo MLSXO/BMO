@@ -95,11 +95,13 @@ if (document.getElementById("bmoChart")) {
                             titleMarginBottom: 8,
 
                             callbacks: {
-                                title: context => context[0].raw.navn,
+                                title: () => "",
 
                                 label: context => [
+                                    context.raw.navn,
                                     "BMO-score: " + context.raw.x,
-                                    "KIT-score: " + context.raw.y
+                                    "KIT-score: " + context.raw.y,
+                                    ""
                                 ]
                             }
                         }
