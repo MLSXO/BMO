@@ -163,7 +163,7 @@ let slideIndex = 1;
 showSlides(slideIndex);
 
 
-function showSlides(n) {
+function showSlides1(n) {
     let i;
     let slides = document.getElementsByClassName("mySlides");
     let dots = document.getElementsByClassName("dot");
@@ -178,7 +178,7 @@ function showSlides(n) {
     slides[slideIndex-1].style.display = "block";
     dots[slideIndex-1].className += " active";
 }
-showSlides();
+showSlides1();
 
 function showSlides() {
     let i;
@@ -189,7 +189,7 @@ function showSlides() {
     slideIndex++;
     if (slideIndex > slides.length) {slideIndex = 1}
     slides[slideIndex-1].style.display = "block";
-    setTimeout(showSlides, 20000); // Change image every 20 seconds
+    setTimeout(showSlides1, 20000); // Change image every 20 seconds
 }
 
 
