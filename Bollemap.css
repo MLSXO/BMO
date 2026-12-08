@@ -152,3 +152,8 @@ nav a.aktiv{
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
 }
+#bollemap{
+    width: 1650px;
+    height: 600px;
+    border: none;
+}
