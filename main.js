@@ -7,7 +7,7 @@ import cors from "cors";
 const mysqlConnection = mysql.createConnection({
     host: "localhost",
     user: "root",
-    password: "Cooper310701!13%",
+    password: "",
     database: "bmo",
 });
 
@@ -89,6 +89,44 @@ app.get("/chartdata", (req, res) => {
         }
     );
 });
+
+app.get("/BMO/top10/bmo", (req, res) => {
+    mysqlConnection.query(
+        `
+        SELECT bagerier.navn, anmeldelser.bmo_score
+        FROM anmeldelser
+        JOIN bagerier
+        ON anmeldelser.bageri_id = bagerier.bageri_id
+        ORDER BY bmo_score DESC
+        LIMIT 10;
+        `,
+        (error, results) => {
+            res.json(results);
+        }
+    );
+});
+
+
+
+app.get("/BMO/top10/kit", (req, res) => {
+    mysqlConnection.query(
+        `
+        SELECT bagerier.navn, anmeldelser.kit_score
+        FROM anmeldelser
+        JOIN bagerier
+        ON anmeldelser.bageri_id = bagerier.bageri_id
+        ORDER BY kit_score DESC
+        LIMIT 10;
+        `,
+        (error, results) => {
+            res.json(results);
+        }
+    );
+});
+
+
+
+
 
 
 // Pokemon-scouting api

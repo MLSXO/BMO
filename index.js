@@ -73,7 +73,7 @@ if (document.getElementById("bmoChart")) {
                                 }
                             },
                             grid: {
-                                color: "#E8D5BC"
+                                color: "saddlebrown"
                             }
                         }
                     },
@@ -159,6 +159,43 @@ function fetchKIT() {
 }
 fetchKIT();
 
+
+function fetchTop10BMO() {
+    fetch("http://localhost:3000/BMO/top10/bmo")
+        .then(response => response.json())
+        .then(data => {
+            const list = document.getElementById("top10BMO");
+
+            for (let i = 0; i < 10; i++) {
+                const li = document.createElement("li");
+
+                li.textContent = data[i].navn + " - " + data[i].bmo_score;
+
+                list.appendChild(li);
+            }
+        });
+}
+
+fetchTop10BMO();
+
+function fetchTop10KIT() {
+    fetch("http://localhost:3000/BMO/top10/kit")
+        .then(response => response.json())
+        .then(data => {
+            const list = document.getElementById("top10KIT");
+
+            for (let i = 0; i < 10; i++) {
+                const li = document.createElement("li");
+
+                li.textContent = data[i].navn + " - " + data[i].kit_score;
+
+                list.appendChild(li);
+            }
+        });
+}
+
+fetchTop10KIT();
+
 let slideIndex = 1;
 showSlides(slideIndex);
 
@@ -209,5 +246,14 @@ formular.addEventListener("submit",function (event){
         "Tak for dit forslag, "+navn+"!";
     formular.reset()
 });
+
+
+
+
+
+
+
+
+
 
 
