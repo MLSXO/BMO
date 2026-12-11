@@ -97,11 +97,35 @@ nav a.aktiv{
     line-height: 1.6;
 }
 
-.topten{
+.toptentittel{
     background-color: #4a3025;
+    text-align: center;
+    padding: 30px;
+}
+
+.toptentittel h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 2rem;
     margin: 0;
-    padding: 40px;
-    text-align: left;
+}
+
+.topten{
+    text-align: center;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #E8D5BC;
+    width: 50%;
+    background-color: #E8D5BC;
+}
+
+.top10kasse{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+    margin: 0;
 }
 
 .topten h1{
@@ -111,14 +135,20 @@ nav a.aktiv{
 }
 
 .topten p{
-    color: #E8D5BC;
+    color: #4a3025;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
     max-width: 900px;
     line-height: 1.6;
 }
 
-
+#top10BMO, #top10KIT{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+}
 
 
 .Insta{
