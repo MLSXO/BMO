@@ -1,3 +1,5 @@
+
+
 if (document.getElementById("bmoChart")) {
 
     fetch("http://localhost:3000/chartdata")
@@ -111,12 +113,6 @@ if (document.getElementById("bmoChart")) {
         })
         .catch(error => console.log("Graf fejl:", error));
 }
-
-
-
-
-
-
 
 
 

@@ -1,3 +1,4 @@
+import "dotenv/config";
 import express from "express";
 import mysql from "mysql2";
 import { MongoClient } from "mongodb";
@@ -5,18 +6,18 @@ import cors from "cors";
 
 // MySQL forbindelse
 const mysqlConnection = mysql.createConnection({
-    host: "localhost",
-    user: "root",
-    password: "",
-    database: "bmo",
+    host: process.env.DB_HOST,
+    user: process.env.DB_USER,
+    password: process.env.DB_PASSWORD,
+    database: process.env.DB_NAME,
 });
 
 const connection = mysqlConnection;
 
 // MongoDB forbindelse
-const client = new MongoClient("mongodb://localhost:27017");
+const client = new MongoClient(process.env.MONGO_URI);
 await client.connect();
-const bmo_community = client.db("bmo_community");
+const bmo_community = client.db(process.env.MONGO_DB);
 
 const app = express();
 app.use(express.json());
@@ -56,24 +57,6 @@ app.get("/BMO/Forside/kit", (req, res) => {
 });
 
 
-app.post("/community/forslag", (req, res) => {
-
-    const forslag = {
-        brugernavn: req.body.brugernavn,
-        bageri_navn: req.body.bageri_navn,
-        kommentar: req.body.kommentar,
-        godkendt: false
-    };
-
-    bmo_community.collection("forslag")
-        .insertOne(forslag)
-        .then(results => {
-            res.json(results);
-        })
-        .catch(error => {
-            res.send(error.message);
-        });
-});
 
 app.get("/chartdata", (req, res) => {
     connection.query(
@@ -123,6 +106,9 @@ app.get("/BMO/top10/kit", (req, res) => {
         }
     );
 });
+
+
+
 
 
 
