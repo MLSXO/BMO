@@ -192,59 +192,93 @@ function fetchTop10KIT() {
 
 fetchTop10KIT();
 
-let slideIndex = 1;
-showSlides(slideIndex);
 
 
-function showSlides1(n) {
-    let i;
-    let slides = document.getElementsByClassName("mySlides");
-    let dots = document.getElementsByClassName("dot");
-    if (n > slides.length) {slideIndex = 1}
-    if (n < 1) {slideIndex = slides.length}
-    for (i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";
-    }
-    for (i = 0; i < dots.length; i++) {
-        dots[i].className = dots[i].className.replace(" active", "");
-    }
-    slides[slideIndex-1].style.display = "block";
-    dots[slideIndex-1].className += " active";
+
+
+const formular = document.getElementById("form-forslag");
+
+
+    formular.addEventListener("submit", function (event) {
+        event.preventDefault();
+
+        const navn = document.getElementById("navn").value;
+        const sted = document.getElementById("sted").value;
+        const by = document.getElementById("by").value;
+        const forslag = document.getElementById("forslag-sted").value;
+
+// Vi har brugt AI til at skulle formentere det til JSON da vi kun vidste fra pokemon-scouting hvordan man gør til SQL
+
+        fetch("http://localhost:3000/community/forslag", {
+            method: "POST",
+            headers: {
+                "Content-Type": "application/json"
+            },
+            body: JSON.stringify({
+                navn: navn,
+                bageri_navn: sted,
+                by: by,
+                kommentar: forslag
+            })
+        })
+            .then(response => response.json())
+            .then(data => {
+                console.log(data);
+
+                document.getElementById("besked").textContent =
+                    "Tak for dit forslag, " + navn + "!";
+
+                formular.reset();
+            });
+    });
+    // Slut
+
+
+// Dette er lavet sammen med AI hvor vi har fået hjælp til at sammensæt de forskellige dele og forståelse
+function fetchForslag() {
+
+    console.log("fetchForslag kører");
+
+    fetch("http://localhost:3000/community/forslag")
+        .then(response => response.json())
+        .then(data => {
+
+            console.log(data);
+
+            const list = document.getElementById("community-forslag");
+
+            list.innerHTML = "";
+
+            for (let i = 0; i < data.length; i++) {
+
+                const p = document.createElement("p");
+                const button = document.createElement("button");
+                const counter = document.createElement("p");
+
+                p.textContent = data[i].bageri_navn + " - " +
+                    data[i].by + " - " + data[i].kommentar;
+
+                button.textContent = "Stem";
+
+                let votes = 0;
+                counter.textContent = votes;
+
+                button.addEventListener("click", () => {
+                    votes++;
+                    counter.textContent = votes;
+                });
+
+                list.appendChild(p);
+                list.appendChild(button);
+                list.appendChild(counter);
+            }
+        });
 }
-showSlides1();
 
-function showSlides() {
-    let i;
-    let slides = document.getElementsByClassName("mySlides");
-    for (i = 0; i < slides.length; i++) {
-        slides[i].style.display = "none";
-    }
-    slideIndex++;
-    if (slideIndex > slides.length) {slideIndex = 1}
-    slides[slideIndex-1].style.display = "block";
-    setTimeout(showSlides1, 20000); // Change image every 20 seconds
+if (document.getElementById("community-forslag")) {
+    fetchForslag();
 }
-
-
-
-
-const formular=document.getElementById("form-forslag");
-console.log(formular);
-formular.addEventListener("submit",function (event){
-    event.preventDefault();
-    const navn = document.getElementById("navn").value;
-    const sted = document.getElementById("sted").value;
-    const by = document.getElementById("by").value;
-    const forslag = document.getElementById("forslag-sted").value;
-
-    console.log(navn, sted, by, forslag);
-    document.getElementById("besked").textContent=
-        "Tak for dit forslag, "+navn+"!";
-    formular.reset()
-});
-
-
-
+// Slut
 
 
 
