@@ -1,4 +1,4 @@
-/*udvider indholdet ud til kanten af hjemmesiden
+/*udvider indholdet ud til kanten af hjemmesiden*/
 body{
     margin: 0;
 }
@@ -110,8 +110,6 @@ https://www.w3schools.com/howto/howto_css_image_responsive.asp
     top: 0;
 }
 
-
-
 .active, .dot:hover {
     background-color: #717171;
 }
@@ -131,7 +129,7 @@ https://www.w3schools.com/css/css_display.asp
 https://www.w3schools.com/css/css_padding.asp
  */
 .Om{
-    background-color: saddlebrown;
+    background-color: #4a3025;
     padding-top: 30px;
     margin-top: 0;
     padding-bottom: 60px;
@@ -156,18 +154,43 @@ https://www.w3schools.com/css/css_padding.asp
     line-height: 1.6;
 }
 
-/*Felterne i body er tilpasset til hinanden så der er en glider overgang. samt er indehold i feltet justeret til
-hvordan vi øsnker det skal se ud
+
+/*https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_flex-direction.php
+https://www.w3schools.com/css/css_border.asp
+https://www.w3schools.com/css/css3_borders.asp
+https://www.w3schools.com/css/css3_shadows_box.asp
+Vores Fetch data bliver sat i en flexbox og sat pænt op
  */
-.top{
+.toptitel{
     background-color: #E8D5BC;
-    padding-top: 30px;
-    margin-top: 0;
-    padding-bottom: 60px;
-    margin-bottom: 0;
-    text-align: right;
-    padding-right: 40px;
+    text-align: center;
+    padding: 30px;
 }
+.toptitel h1{
+    color: #E05726;
+    font-family: "segoe print", cursive;
+    font-size: 2rem;
+    margin: 0;
+}
+.topkasse{
+    text-align: center;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+   margin: 0;
+}
+
+.top{
+    text-align: center;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #E8D5BC;
+    width: 50%;
+    background-color: #4a3025;
+   }
+
 /*ændring af typografi*/
 .top h1{
     color: #E05726;
@@ -177,69 +200,79 @@ hvordan vi øsnker det skal se ud
 
 /*ændring af typografi*/
 .top p{
-    color: saddlebrown;
+    color: #E8D5BC;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
 }
 
-/*ændring af typografi*/
-#topBMO{
-    font-size: 1.5rem;
-    font-family: "segoe print", cursive;
-    color: saddlebrown;
+#topBMO, #topKIT{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
 }
 
-/*ændring af typografi*/
-#topKIT{
-    font-size: 1.5rem;
-    font-family: "segoe print", cursive;
-    color: saddlebrown;
-}
+
+
+
+
+
+
+
+
+
 
 /*Felterne i body er tilpasset til hinanden så der er en glider overgang. samt er indehold i feltet justeret til
 hvordan vi øsnker det skal se ud
  */
-.citat{
-    background-color: saddlebrown;
-    padding-top: 30px;
-    margin-top: 0;
-    padding-bottom: 60px;
-    margin-bottom: 0;
-    padding-left: 40px;
+.citattitel{
+    background-color: #4a3025;
+    margin: 0;
+    padding: 40px;
 }
 
 /*ændring af typografi*/
-.citat h1{
+.citattitel h1{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 3rem;
 }
 
 /*ændring af typografi*/
-.citat p{
-    color: #E8D5BC;
+.citattitel p{
+    color: #4a3025;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
 }
 
 /*understregninger osv. bliver fjernet*/
-.citat a{
+.citattitel a{
     text-decoration: none;
 }
-.irish{
+
+.citat1, .citat2, .citat3{
+   background-color: #E8D5BC;
+    border-radius: 15px;
+    padding: 25px;
+    box-shadow: 0 4px 10px #E8D5BC;
+margin-bottom: 30px;
+}
+
+.citat1 img, .citat2 img, .citat3 img{
     width: 80px;
     height: auto;
 }
 
-.kosmo{
-    width: 100px;
-    height: auto;
-}
 
-.finans{
-    width: 90px;
-    height: auto;
-}
+
+
+
+
+
+
+
+
 
 .Insta{
     width: 40px;

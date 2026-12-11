@@ -47,18 +47,19 @@ nav a:hover {
 https://www.w3schools.com/css/css_navbar_horizontal.asp
  */
 nav a.aktiv{
-    color: saddlebrown;
+    color: #4a3025;
     text-decoration: underline;
 }
 
+#bollemap{
+    border-radius: 15px;
+}
 .map{
-    background-color: saddlebrown;
-    padding-top: 30px;
-    margin-top: 0;
-    padding-bottom: 60px;
-    margin-bottom: 0;
+    background-color: #4a3025;
+    padding: 40px;
+    margin: 0;
     text-align: left;
-    padding-left: 40px;
+    box-sizing: border-box;
 }
 
 .map h1{
@@ -77,12 +78,10 @@ nav a.aktiv{
 
 .graf{
     background-color: #E8D5BC;
-    padding-top: 30px;
-    margin-top: 0;
-    padding-bottom: 60px;
-    margin-bottom: 0;
+    margin: 0;
+    padding: 40px;
     text-align: right;
-    padding-right: 40px;
+
 }
 
 .graf h1{
@@ -92,20 +91,17 @@ nav a.aktiv{
 }
 
 .graf p{
-    color: saddlebrown;
+    color: #4a3025;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
     line-height: 1.6;
 }
 
 .topten{
-    background-color: saddlebrown;
-    padding-top: 30px;
-    margin-top: 0;
-    padding-bottom: 60px;
-    margin-bottom: 0;
+    background-color: #4a3025;
+    margin: 0;
+    padding: 40px;
     text-align: left;
-    padding-left: 40px;
 }
 
 .topten h1{
