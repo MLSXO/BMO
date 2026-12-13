@@ -173,6 +173,8 @@ Vores Fetch data bliver sat i en flexbox og sat pænt op
     font-size: 2rem;
     margin: 0;
 }
+
+/*hele top 5 feltet bliver sat i en flexbox, vi opstiller indeholdet efter hvad vi ønsker*/
 .topkasse{
     text-align: center;
     display: flex;
@@ -182,6 +184,7 @@ Vores Fetch data bliver sat i en flexbox og sat pænt op
    margin: 0;
 }
 
+/*Her bliver vores kit score og bmo score sat i hver deres kasse, der bliver valgt farver og boxene bliver justeret efter vores behov*/
 .top{
     text-align: center;
     border: none;
@@ -205,6 +208,7 @@ Vores Fetch data bliver sat i en flexbox og sat pænt op
     font-size: 1.5rem;
 }
 
+/* her bliver vores fetchkald/id sat i en flexbox, efter ønsket opstilling*/
 #topBMO, #topKIT{
     display: flex;
     flex-direction: column;
@@ -212,16 +216,6 @@ Vores Fetch data bliver sat i en flexbox og sat pænt op
     justify-content: space-between;
     align-items: center;
 }
-
-
-
-
-
-
-
-
-
-
 
 /*Felterne i body er tilpasset til hinanden så der er en glider overgang. samt er indehold i feltet justeret til
 hvordan vi øsnker det skal se ud
@@ -251,28 +245,20 @@ hvordan vi øsnker det skal se ud
     text-decoration: none;
 }
 
+/*Her bliver citaterne sat i hver deres box, der bliver valgt farver og boxene bliver justeret efter vores behov*/
 .citat1, .citat2, .citat3{
-   background-color: #E8D5BC;
+    background-color: #E8D5BC;
     border-radius: 15px;
     padding: 25px;
     box-shadow: 0 4px 10px #E8D5BC;
-margin-bottom: 30px;
+    margin-bottom: 30px;
 }
 
+/*Her skaleres billederne, til den øsnket størrelse*/
 .citat1 img, .citat2 img, .citat3 img{
     width: 80px;
     height: auto;
 }
-
-
-
-
-
-
-
-
-
-
 
 .Insta{
     width: 40px;
