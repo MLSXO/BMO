@@ -134,7 +134,7 @@ nav a.aktiv{
     font-size: 2rem;
 }
 
-.topten p{
+.topten ol, .topten p{
     color: #4a3025;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;

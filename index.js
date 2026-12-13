@@ -255,6 +255,9 @@ function fetchForslag() {
                 const button = document.createElement("button");
                 const counter = document.createElement("p");
 
+                const box = document.createElement("div");
+                box.classList.add("forslag");
+
                 p.textContent = data[i].bageri_navn + " - " +
                     data[i].by + " - " + data[i].kommentar;
 
@@ -268,9 +271,10 @@ function fetchForslag() {
                     counter.textContent = votes;
                 });
 
-                list.appendChild(p);
-                list.appendChild(button);
-                list.appendChild(counter);
+                box.appendChild(p);
+                box.appendChild(button);
+                box.appendChild(counter);
+                list.appendChild(box);
             }
         });
 }

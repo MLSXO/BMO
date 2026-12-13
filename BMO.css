@@ -199,7 +199,7 @@ Vores Fetch data bliver sat i en flexbox og sat pænt op
 }
 
 /*ændring af typografi*/
-.top p{
+.top ol, .top p{
     color: #E8D5BC;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
