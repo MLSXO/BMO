@@ -82,7 +82,7 @@ body{
 #forslag h2{
     color: #E3D5BF;
     text-align: center;
-font-size: 36px;
+    font-size: 36px;
 }
 
 #form-forslag{
@@ -213,4 +213,39 @@ color: #7D4920;
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+
+    #community-forslag{
+        width: 100%;
+        padding: 2px;
+        grid-template-columns: repeat(2,1fr);
+    }
+
+    .fællestitel{
+        flex-direction: column;
+        padding: 30px;
+        gap: 10px;
+    }
 }

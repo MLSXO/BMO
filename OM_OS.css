@@ -78,10 +78,7 @@ main p {
     align-items: center;
     gap: 40px;
     background-color: #E8D5BC;
-}
-
-.om-os-tekst {
-    flex: 1;
+    text-align: left;
 }
 
 #om-os img {
@@ -146,63 +143,43 @@ main p {
     color: #E05726;
 }
 
-#kontakt {
+.kontakt {
     background-color: #4a3025;
     color: #E8D5BC;
     text-align: center;
 }
 
-#kontakt h2 {
+.kontakt h2 {
     color: #E05726;
 }
 
-#kontakt a {
-    display: inline-block;
-    background-color: #E8D5BC;
-    color: #7D4920;
-    padding: 15px 25px;
-    border-radius: 10px;
-    text-decoration: none;
-    font-weight: 700;
-}
-
-.kontakt-container a {
-    flex: 1;
-    max-width: 400px;
-    padding: 30px;
-    background-color: #E8D5BC;
-    color: #4a3025;
-    border-radius: 15px;
-    text-decoration: none;
+.kontakfelt{
     text-align: center;
-    font-weight: 700;
+    display: flex;
+    justify-content: center;
+    gap: 30px;
+    padding: 60px;
+    margin: 0;
 }
 
-@media (max-width: 768px) {
-    #om-os {
-        flex-direction: column;
-    }
+.kontaktboxe1, .kontaktboxe2{
+    display: flex;
+    flex-direction: column;
+    gap: 10px;
+    justify-content: space-between;
+    align-items: center;
+    background-color: #E8D5BC;
+    border: none;
+    border-radius: 15px;
+    box-shadow: 0 4px 10px #E8D5BC;
+    padding: 30px;
+}
 
-    #om-os img {
-        width: 100%;
-    }
-
-    .fakta-container {
-        flex-direction: column;
-    }
-
-    .medier {
-        flex-direction: column;
-    }
-    .kontakt-container {
-        flex-direction: column;
-        align-items: stretch;
-    }
-
-    .kontakt-container a {
-        max-width: none;
-        overflow-wrap: anywhere;
-    }
+.kontaktboxe1 a, .kontaktboxe2 a{
+    font-weight: 700;
+    text-decoration: none;
+    color: #4a3025;
+    text-align: center;
 }
 
 .Insta{
@@ -232,4 +209,55 @@ main p {
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
+}
+
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+
+    .kontaktboxe{
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        flex-direction: column;
+        gap: 20px;
+    }
+
+    #om-os {
+        flex-direction: column;
+    }
+
+    #om-os img {
+        width: 100%;
+    }
+
+    .fakta-container {
+        flex-direction: column;
+    }
+
+    .medier {
+        flex-direction: column;
+    }
+
+    .kontakfelt{
+        flex-direction: column;
+    }
 }

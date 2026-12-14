@@ -199,3 +199,48 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     font-size: 1.5rem;
 }
 
+@media screen and (max-width: 768px) {
+    header {
+        flex-direction: column;
+        padding: 10px;
+        gap: 10px;
+    }
+
+    .logo {
+        width: 150px;
+    }
+
+    nav {
+        justify-content: center;
+        flex-wrap: wrap;
+        gap: 12px;
+    }
+
+    nav a {
+        font-size: 0.9rem;
+        white-space: nowrap;
+    }
+
+    .map {
+        padding: 20px;
+    }
+
+    .graf {
+        padding: 20px;
+    }
+
+    #bmoChart {
+        max-width: 100%;
+    }
+
+    .top10kasse{
+        flex-direction: column;
+        padding: 12px;
+        gap: 30px;
+    }
+
+    .topten{
+        width: 100%;
+        padding: 5px;
+    }
+}
