@@ -24,13 +24,16 @@ app.use(express.json());
 app.use(cors());
 
 
+
+
+// Her henter vi de 5 bedst bedømte Bmo og deres bagerinavne
 app.get("/BMO/Forside/bmo", (req, res) => {
     mysqlConnection.query(
         `
             SELECT bagerier.navn, anmeldelser.bmo_score
             FROM anmeldelser
-             JOIN bagerier
-         ON anmeldelser.bageri_id = bagerier.bageri_id
+                     JOIN bagerier
+                          ON anmeldelser.bageri_id = bagerier.bageri_id
             ORDER BY bmo_score DESC
                 LIMIT 5;
         `,
@@ -39,16 +42,16 @@ app.get("/BMO/Forside/bmo", (req, res) => {
         }
     );
 });
-
+// Her henter vi de 5 bedst bedømte Kitscores og deres bagerinavne
 app.get("/BMO/Forside/kit", (req, res) => {
     mysqlConnection.query(
         `
-        SELECT bagerier.navn, anmeldelser.kit_score
-        FROM anmeldelser
-        JOIN bagerier
-        ON anmeldelser.bageri_id = bagerier.bageri_id
-        ORDER BY kit_score DESC
-        LIMIT 5;
+            SELECT bagerier.navn, anmeldelser.kit_score
+            FROM anmeldelser
+                     JOIN bagerier
+                          ON anmeldelser.bageri_id = bagerier.bageri_id
+            ORDER BY kit_score DESC
+                LIMIT 5;
         `,
         (error, results) => {
             res.json(results);
@@ -57,37 +60,7 @@ app.get("/BMO/Forside/kit", (req, res) => {
 });
 
 
-app.post("/community/forslag", (req, res) => {
-
-    const forslag = {
-        navn: req.body.navn,
-        bageri_navn: req.body.bageri_navn,
-        by: req.body.by,
-        kommentar: req.body.kommentar
-    };
-
-    bmo_community.collection("forslag")
-        .insertOne(forslag)
-        .then(results => {
-            res.json(results);
-        })
-        .catch(error => {
-            res.send(error.message);
-        });
-});
-
-
-app.get("/community/forslag", (req, res) => {
-
-    bmo_community.collection("forslag")
-        .find({})
-        .toArray()
-        .then(results => {
-            res.json(results);
-        });
-});
-
-
+// Her bruger vi JOIN til at hente bagerinavne, Bmoscores og Kitscores til vores scatter chart.
 app.get("/chartdata", (req, res) => {
     connection.query(
         `SELECT bagerier.navn, anmeldelser.bmo_score, anmeldelser.kit_score
@@ -103,6 +76,7 @@ app.get("/chartdata", (req, res) => {
     );
 });
 
+// Her henter vi de 10 bedst bedømte Bmo og deres bagerinavne
 app.get("/BMO/top10/bmo", (req, res) => {
     mysqlConnection.query(
         `
@@ -121,15 +95,16 @@ app.get("/BMO/top10/bmo", (req, res) => {
 
 
 
+// Her henter vi de 10 bedst bedømte Kitscores og deres bagerinavne
 app.get("/BMO/top10/kit", (req, res) => {
     mysqlConnection.query(
         `
-        SELECT bagerier.navn, anmeldelser.kit_score
-        FROM anmeldelser
-        JOIN bagerier
-        ON anmeldelser.bageri_id = bagerier.bageri_id
-        ORDER BY kit_score DESC
-        LIMIT 10;
+            SELECT bagerier.navn, anmeldelser.kit_score
+            FROM anmeldelser
+                     JOIN bagerier
+                          ON anmeldelser.bageri_id = bagerier.bageri_id
+            ORDER BY kit_score DESC
+                LIMIT 10;
         `,
         (error, results) => {
             res.json(results);
@@ -138,8 +113,35 @@ app.get("/BMO/top10/kit", (req, res) => {
 });
 
 
+// Taget fra pokemon-scouting
+app.get("/community/forslag", (req, res) => {
+
+    bmo_community.collection("forslag")
+        .find({})// Henter alt i arrayet
+        .toArray()// Omdanner resultatet til et array
+        .then(results => {
+            res.json(results);
+        });
+});
 
 
+// Taget fra pokemon-scouting app.post("/trainers/:id/scouting/watchlist"
+app.post("/community/forslag", (req, res) => {
+
+    const values = {
+        navn: req.body.navn,
+        bageri_navn: req.body.bageri_navn,
+        by: req.body.by,
+        kommentar: req.body.kommentar
+    };
+
+    bmo_community.collection("forslag")
+        .insertOne(values)
+        .then(results => {
+            res.json(results);
+        });
+});
+//Slut
 
 
 // Pokemon-scouting api

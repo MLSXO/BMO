@@ -1,6 +1,7 @@
-
+// Vi bruger et if statement så grafen kun bliver oprettet på den side, hvor bmoChart ligger
 if (document.getElementById("bmoChart")) {
 
+// Vi fetcher vores anmeldelser og bruger et for loop til at gemme dem i et array til vores scatter chart
     fetch("http://localhost:3000/chartdata")
         .then(response => response.json())
         .then(data => {
@@ -17,7 +18,7 @@ if (document.getElementById("bmoChart")) {
                 });
             }
 
-            // Vi har brugt Chart.js hjemmeside til denne kode:
+            // Vi har brugt Chart.js hjemmeside til at lave vores scatter chart
             // https://www.chartjs.org/docs/latest/charts/scatter.html
 
             new Chart(document.getElementById("bmoChart"), {
@@ -33,10 +34,11 @@ if (document.getElementById("bmoChart")) {
                         pointHoverRadius: 8
                     }]
                 },
-
+// Gør at grafen automatisk tilpasser sig skærmstørrelsen
                 options: {
                     responsive: true,
-
+// Akser og overskrifter
+// https://www.chartjs.org/docs/latest/axes/labelling.html
                     scales: {
                         x: {
                             title: {
@@ -68,6 +70,9 @@ if (document.getElementById("bmoChart")) {
                                     weight: "bold"
                                 }
                             },
+                            // Grid og ticks
+                            // https://www.chartjs.org/docs/latest/axes/styling.html
+
                             ticks: {
                                 font: {
                                     size: 14
@@ -78,12 +83,13 @@ if (document.getElementById("bmoChart")) {
                             }
                         }
                     },
-
+// Skjuler den automatiske forklaring, da vi allerede har navngivet akserne
                     plugins: {
                         legend: {
                             display: false
                         },
-
+// Tooltip og callbacks
+// https://www.chartjs.org/docs/latest/configuration/tooltip.html
                         tooltip: {
                             titleFont: {
                                 size: 18
@@ -94,7 +100,7 @@ if (document.getElementById("bmoChart")) {
                             padding: 14,
                             bodySpacing: 6,
                             titleMarginBottom: 8,
-
+// Her bruger vi context.raw til at vise dataen, når man hover over en af prikkerne på charten
                             callbacks: {
                                 title: () => "",
 
@@ -117,7 +123,7 @@ if (document.getElementById("bmoChart")) {
 
 
 
-
+// Her fetcher vi vores top 5 BMO fra endpointet som bruges i et for loop til at vise bageriernes navne og scores i en liste.
 function fetchBMO() {
     fetch("http://localhost:3000/BMO/Forside/bmo")
         .then(response => response.json())
@@ -136,7 +142,7 @@ function fetchBMO() {
 
 fetchBMO();
 
-
+// Her fetcher vi vores top 5 Kitscores fra endpointet som bruges i et for loop til at vise bageriernes navne og scores i en liste.
 function fetchKIT() {
     fetch("http://localhost:3000/BMO/Forside/kit")
         .then(response => response.json())
@@ -154,7 +160,7 @@ function fetchKIT() {
 }
 fetchKIT();
 
-
+// Her fetcher vi vores top 10 BMO fra endpointet som bruges i et for loop til at vise bageriernes navne og scores i en liste.
 function fetchTop10BMO() {
     fetch("http://localhost:3000/BMO/top10/bmo")
         .then(response => response.json())
@@ -172,7 +178,7 @@ function fetchTop10BMO() {
 }
 
 fetchTop10BMO();
-
+// Her fetcher vi vores top 10 Kitscores fra endpointet som bruges i et for loop til at vise bageriernes navne og scores i en liste.
 function fetchTop10KIT() {
     fetch("http://localhost:3000/BMO/top10/kit")
         .then(response => response.json())
@@ -192,43 +198,45 @@ function fetchTop10KIT() {
 fetchTop10KIT();
 
 
+
+
+
 const formular = document.getElementById("form-forslag");
 
 
-    formular.addEventListener("submit", function (event) {
-        event.preventDefault();
+formular.addEventListener("submit", function (event) {
+    event.preventDefault();
 
-        const navn = document.getElementById("navn").value;
-        const sted = document.getElementById("sted").value;
-        const by = document.getElementById("by").value;
-        const forslag = document.getElementById("forslag-sted").value;
+    const navn = document.getElementById("navn").value;
+    const sted = document.getElementById("sted").value;
+    const by = document.getElementById("by").value;
+    const forslag = document.getElementById("forslag-sted").value;
 
 // Vi har brugt AI til at skulle formentere det til JSON da vi kun vidste fra pokemon-scouting hvordan man gør til SQL
 
-        fetch("http://localhost:3000/community/forslag", {
-            method: "POST",
-            headers: {
-                "Content-Type": "application/json"
-            },
-            body: JSON.stringify({
-                navn: navn,
-                bageri_navn: sted,
-                by: by,
-                kommentar: forslag
-            })
+    fetch("http://localhost:3000/community/forslag", {
+        method: "POST",
+        headers: {
+            "Content-Type": "application/json"
+        },
+        body: JSON.stringify({
+            navn: navn,
+            bageri_navn: sted,
+            by: by,
+            kommentar: forslag
         })
-            .then(response => response.json())
-            .then(data => {
-                console.log(data);
+    })
+        .then(response => response.json())
+        .then(data => {
+            console.log(data);
 
-                document.getElementById("besked").textContent =
-                    "Tak for dit forslag, " + navn + "!";
+            document.getElementById("besked").textContent =
+                "Tak for dit forslag, " + navn + "!";
 
-                formular.reset();
-                fetchForslag();
-            });
-    });
-    // Slut
+            formular.reset();
+        });
+});
+// Slut
 
 
 // Dette er lavet sammen med AI hvor vi har fået hjælp til at sammensæt de forskellige dele og forståelse
@@ -280,11 +288,5 @@ if (document.getElementById("community-forslag")) {
     fetchForslag();
 }
 // Slut
-
-
-
-
-
-
 
 
