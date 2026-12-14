@@ -1,5 +1,4 @@
 
-
 if (document.getElementById("bmoChart")) {
 
     fetch("http://localhost:3000/chartdata")
