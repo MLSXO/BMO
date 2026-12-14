@@ -51,9 +51,19 @@ nav a.aktiv{
     text-decoration: underline;
 }
 
+/*https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_flex-direction.php
+https://www.w3schools.com/css/css_border.asp
+https://www.w3schools.com/css/css3_borders.asp
+https://www.w3schools.com/css/css3_shadows_box.asp
+*/
+/*Dette giver kortet afrundet kanter*/
 #bollemap{
     border-radius: 15px;
+    border: none;
 }
+
+/*Dette er opsætningen feltet koretet er i, samt placering af kortet i feltet*/
 .map{
     background-color: #4a3025;
     padding: 40px;
@@ -62,12 +72,14 @@ nav a.aktiv{
     box-sizing: border-box;
 }
 
+/*valg af farve og typografi for overskriften*/
 .map h1{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 2rem;
 }
 
+/*valg af farve og typografi for teksten, samt opstilling af text*/
 .map p{
     color: #E8D5BC;
     font-family: "segoe print", cursive;
@@ -76,20 +88,22 @@ nav a.aktiv{
     line-height: 1.6;
 }
 
+/*Dette er opsætning af feltet grafen er i, samt siger vi at alt tekst skal stå til højre*/
 .graf{
     background-color: #E8D5BC;
     margin: 0;
     padding: 40px;
     text-align: right;
-
 }
 
+/*valg af farve og typografi for overskriften*/
 .graf h1{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 2rem;
 }
 
+/*valg af farve og typografi for teksten, samt opstilling af text*/
 .graf p{
     color: #4a3025;
     font-family: "segoe print", cursive;
@@ -97,12 +111,14 @@ nav a.aktiv{
     line-height: 1.6;
 }
 
+/*Her opstiller vi feltet top 10 står i*/
 .toptentittel{
     background-color: #4a3025;
     text-align: center;
     padding: 30px;
 }
 
+/*valg af farve og typografi for overskriften*/
 .toptentittel h1{
     color: #E05726;
     font-family: "segoe print", cursive;
@@ -110,6 +126,7 @@ nav a.aktiv{
     margin: 0;
 }
 
+/*Dette er opsætningen af kasserne dataen står i*/
 .topten{
     text-align: center;
     border: none;
@@ -119,6 +136,7 @@ nav a.aktiv{
     background-color: #E8D5BC;
 }
 
+/*Dette er opsætningen af kasserne, hvordan kasserne står ift. hinanden og hvordan de står i top 10 feltet*/
 .top10kasse{
     text-align: center;
     display: flex;
@@ -128,12 +146,14 @@ nav a.aktiv{
     margin: 0;
 }
 
+/*valg af farve og typografi for overskriften*/
 .topten h1{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 2rem;
 }
 
+/*Dette er valg af farve og typografi til teksten og listen(dataen) i hele feltet*/
 .topten ol, .topten p{
     color: #4a3025;
     font-family: "segoe print", cursive;
@@ -142,6 +162,7 @@ nav a.aktiv{
     line-height: 1.6;
 }
 
+/*Dette er valg af opstillingen af dataen inde i kasserne*/
 #top10BMO, #top10KIT{
     display: flex;
     flex-direction: column;
@@ -149,7 +170,6 @@ nav a.aktiv{
     justify-content: space-between;
     align-items: center;
 }
-
 
 .Insta{
     width: 40px;
@@ -178,8 +198,4 @@ nav a.aktiv{
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
 }
-#bollemap{
-    width: 1650px;
-    height: 600px;
-    border: none;
-}
+

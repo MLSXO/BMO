@@ -9,14 +9,15 @@ https://www.w3schools.com/cssref/css3_pr_justify-content.php
 https://www.w3schools.com/cssref/css3_pr_gap.php
 https://www.w3schools.com/howto/howto_js_sticky_header.asp
  */
+
 /*Tilpasser billedets størrelse*/
 .logo{
     width: 250px;
     height: auto;
 }
 
-
- /*header laves, som en flexbox*/
+ /*header laves, som en flexbox og opstilles efter vores ønsker om en let intuitiv header der bevæger sig med ned
+ af hjemmesiden*/
 header{
     background-color: #E8D5BC;
     border-bottom: 2px solid black;
@@ -28,12 +29,12 @@ header{
     position: sticky;
     top: 0;
 }
-/*nav laves også flex*/
+
+/*nav laves også flex, på den måde kan vi styrer hvordan den står i headeren*/
 nav{
     display: flex;
     gap: 25px;
 }
-
 
 /*ændring af typografi*/
 nav a {
@@ -130,11 +131,8 @@ https://www.w3schools.com/css/css_padding.asp
  */
 .Om{
     background-color: #4a3025;
-    padding-top: 30px;
-    margin-top: 0;
-    padding-bottom: 60px;
-    margin-bottom: 0;
-    padding-left: 40px;
+    margin: 0;
+    padding: 40px;
 }
 
 /*ændring af typografi*/
@@ -154,7 +152,6 @@ https://www.w3schools.com/css/css_padding.asp
     line-height: 1.6;
 }
 
-
 /*https://www.w3schools.com/css/css3_flexbox.asp
 https://www.w3schools.com/cssref/css3_pr_flex-direction.php
 https://www.w3schools.com/css/css_border.asp
@@ -167,6 +164,7 @@ Vores Fetch data bliver sat i en flexbox og sat pænt op
     text-align: center;
     padding: 30px;
 }
+
 .toptitel h1{
     color: #E05726;
     font-family: "segoe print", cursive;

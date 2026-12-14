@@ -47,7 +47,6 @@ nav a.aktiv{
     text-decoration: underline;
 }
 
-@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
 body {
     margin: 0;
     background-color: #E3D5BF;
@@ -73,6 +72,7 @@ main p {
     font-size: 20px;
     line-height: 1.6;
 }
+
 #om-os {
     display: flex;
     align-items: center;
@@ -115,7 +115,6 @@ main p {
     width: 200px;
     height: 80px;
     object-fit: contain;
-
 }
 
 #fakta {
@@ -146,6 +145,7 @@ main p {
     margin: 0;
     color: #E05726;
 }
+
 #kontakt {
     background-color: #4a3025;
     color: #E8D5BC;
@@ -165,6 +165,7 @@ main p {
     text-decoration: none;
     font-weight: 700;
 }
+
 .kontakt-container a {
     flex: 1;
     max-width: 400px;
@@ -175,8 +176,8 @@ main p {
     text-decoration: none;
     text-align: center;
     font-weight: 700;
-
 }
+
 @media (max-width: 768px) {
     #om-os {
         flex-direction: column;
@@ -226,6 +227,7 @@ main p {
     font-family: "segoe print", cursive;
     font-size: 1rem;
 }
+
 .foot h1{
     color: #E05726;
     font-family: "segoe print", cursive;

@@ -38,6 +38,7 @@ nav a {
 nav a:hover {
     color: white;
 }
+
 /*
 https://www.w3schools.com/css/css_navbar_horizontal.asp
  */
@@ -46,28 +47,29 @@ nav a.aktiv{
     text-decoration: underline;
 }
 
-
-
-@import url('https://fonts.googleapis.com/css2?family=Kalam:wght@300;400;700&display=swap');
 body{
     margin: 0;
     background-color: #E3D5BF;
     font-family: "segoe print", cursive;
 }
+
 #fællesskab {
     text-align: center;
     margin: 0;
     padding: 30px;
     background-color: #4a3025;
 }
+
 #fællesskab h1{
     color:#E05726;
     font-size: 48px;
 }
+
 #fællesskab h2{
     color:#E8D5BC;
     font-size: 32px;
 }
+
 #fællesskab p{
     font-size: 20px;
     color: #E8D5BC;
@@ -76,11 +78,13 @@ body{
     background-color: #E8D5BC;
     padding: 60px 10%;
 }
+
 #forslag h2{
     color: #E3D5BF;
     text-align: center;
 font-size: 36px;
 }
+
 #form-forslag{
     display: flex;
     flex-direction: column;
@@ -91,14 +95,15 @@ font-size: 36px;
     max-width: 500px;
     margin: auto;
 }
+
 #form-forslag input{
     padding: 12px;
     border-radius: 8px;
     font-family: "segoe print", cursive;
     font-size: 16px;
     border:1px solid #7D4920;
-
 }
+
 #form-forslag textarea{
     padding: 12px;
     border-radius: 8px;
@@ -107,11 +112,13 @@ font-size: 36px;
     border:1px solid #7D4920;
     height: 100px;
 }
+
 #form-forslag label{
     color:#E8D5BC;
     font-size: 20px;
     font-weight: 700;
 }
+
 #form-forslag button{
     background-color: #E05726;
     color: white;
@@ -122,8 +129,6 @@ font-size: 36px;
     border: none;
     cursor: pointer;
 }
-
-
 
 .fællestitel{
     background-color: #4a3025;
@@ -158,21 +163,22 @@ font-size: 36px;
     padding: 20px;
 }
 
-
-
 #afslutning{
     background-color: #E8D5BC;
     text-align: center;
     padding: 40px;
 }
+
 #afslutning h2{
     color: #E05726;
     font-size: 32px;
 }
+
 #afslutning p{
     font-size: 20px;
     color: #E8D5BC;
 }
+
 #besked {
 color: #7D4920;
     text-align: center;
@@ -202,6 +208,7 @@ color: #7D4920;
     font-family: "segoe print", cursive;
     font-size: 1rem;
 }
+
 .foot h1{
     color: #E05726;
     font-family: "segoe print", cursive;
