@@ -26,7 +26,7 @@ app.use(cors());
 
 
 
-
+// Her henter vi de 5 bedst bedømte Bmo og deres bagerinavne
 app.get("/BMO/Forside/bmo", (req, res) => {
     mysqlConnection.query(
         `
@@ -42,7 +42,7 @@ app.get("/BMO/Forside/bmo", (req, res) => {
         }
     );
 });
-
+// Her henter vi de 5 bedst bedømte Kitscores og deres bagerinavne
 app.get("/BMO/Forside/kit", (req, res) => {
     mysqlConnection.query(
         `
@@ -60,7 +60,7 @@ app.get("/BMO/Forside/kit", (req, res) => {
 });
 
 
-
+// Her bruger vi JOIN til at hente bagerinavne, Bmoscores og Kitscores til vores scatter chart.
 app.get("/chartdata", (req, res) => {
     connection.query(
         `SELECT bagerier.navn, anmeldelser.bmo_score, anmeldelser.kit_score
@@ -76,6 +76,7 @@ app.get("/chartdata", (req, res) => {
     );
 });
 
+// Her henter vi de 10 bedst bedømte Bmo og deres bagerinavne
 app.get("/BMO/top10/bmo", (req, res) => {
     mysqlConnection.query(
         `
@@ -94,6 +95,7 @@ app.get("/BMO/top10/bmo", (req, res) => {
 
 
 
+// Her henter vi de 10 bedst bedømte Kitscores og deres bagerinavne
 app.get("/BMO/top10/kit", (req, res) => {
     mysqlConnection.query(
         `
