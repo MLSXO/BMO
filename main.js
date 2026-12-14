@@ -1,4 +1,3 @@
-import "dotenv/config";
 import express from "express";
 import mysql from "mysql2";
 import { MongoClient } from "mongodb";
@@ -6,25 +5,22 @@ import cors from "cors";
 
 // MySQL forbindelse
 const mysqlConnection = mysql.createConnection({
-    host: process.env.DB_HOST,
-    user: process.env.DB_USER,
-    password: process.env.DB_PASSWORD,
-    database: process.env.DB_NAME,
+    host: "localhost",
+    user: "root",
+    password: "DitNyePassword123!",
+    database: "bmo",
 });
 
 const connection = mysqlConnection;
 
 // MongoDB forbindelse
-const client = new MongoClient(process.env.MONGO_URI);
+const client = new MongoClient("mongodb://localhost:27017");
 await client.connect();
-const bmo_community = client.db(process.env.MONGO_DB);
+const bmo_community = client.db("bmo_community");
 
 const app = express();
 app.use(express.json());
 app.use(cors());
-
-
-
 
 
 app.get("/BMO/Forside/bmo", (req, res) => {
@@ -60,6 +56,24 @@ app.get("/BMO/Forside/kit", (req, res) => {
 });
 
 
+app.post("/community/forslag", (req, res) => {
+
+    const forslag = {
+        brugernavn: req.body.brugernavn,
+        bageri_navn: req.body.bageri_navn,
+        kommentar: req.body.kommentar,
+        godkendt: false
+    };
+
+    bmo_community.collection("forslag")
+        .insertOne(forslag)
+        .then(results => {
+            res.json(results);
+        })
+        .catch(error => {
+            res.send(error.message);
+        });
+});
 
 app.get("/chartdata", (req, res) => {
     connection.query(
@@ -111,35 +125,8 @@ app.get("/BMO/top10/kit", (req, res) => {
 });
 
 
-// Taget fra pokemon-scouting
-app.get("/community/forslag", (req, res) => {
-
-    bmo_community.collection("forslag")
-        .find({})// Henter alt i arrayet
-        .toArray()// Omdanner resultatet til et array
-        .then(results => {
-            res.json(results);
-        });
-});
 
 
-// Taget fra pokemon-scouting app.post("/trainers/:id/scouting/watchlist"
-app.post("/community/forslag", (req, res) => {
-
-    const values = {
-        navn: req.body.navn,
-        bageri_navn: req.body.bageri_navn,
-        by: req.body.by,
-        kommentar: req.body.kommentar
-    };
-
-    bmo_community.collection("forslag")
-        .insertOne(values)
-        .then(results => {
-            res.json(results);
-        });
-});
-//Slut
 
 
 // Pokemon-scouting api
