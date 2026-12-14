@@ -192,9 +192,6 @@ function fetchTop10KIT() {
 fetchTop10KIT();
 
 
-
-
-
 const formular = document.getElementById("form-forslag");
 
 
@@ -228,6 +225,7 @@ const formular = document.getElementById("form-forslag");
                     "Tak for dit forslag, " + navn + "!";
 
                 formular.reset();
+                fetchForslag();
             });
     });
     // Slut

@@ -60,10 +60,10 @@ app.get("/BMO/Forside/kit", (req, res) => {
 app.post("/community/forslag", (req, res) => {
 
     const forslag = {
-        brugernavn: req.body.brugernavn,
+        navn: req.body.navn,
         bageri_navn: req.body.bageri_navn,
-        kommentar: req.body.kommentar,
-        godkendt: false
+        by: req.body.by,
+        kommentar: req.body.kommentar
     };
 
     bmo_community.collection("forslag")
@@ -75,6 +75,18 @@ app.post("/community/forslag", (req, res) => {
             res.send(error.message);
         });
 });
+
+
+app.get("/community/forslag", (req, res) => {
+
+    bmo_community.collection("forslag")
+        .find({})
+        .toArray()
+        .then(results => {
+            res.json(results);
+        });
+});
+
 
 app.get("/chartdata", (req, res) => {
     connection.query(
