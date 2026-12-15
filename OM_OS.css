@@ -1,15 +1,17 @@
-
 /* nav/header links:
 https://www.w3schools.com/css/css3_flexbox.asp
 https://www.w3schools.com/cssref/css3_pr_justify-content.php
 https://www.w3schools.com/cssref/css3_pr_gap.php
 https://www.w3schools.com/howto/howto_js_sticky_header.asp
  */
+
+/*Tilpasser logoets størrelse*/
 .logo{
     width: 250px;
     height: auto;
 }
 
+/*Header laves som en flexbox og følger med ned af hjemmesiden*/
 header{
     background-color: #E8D5BC;
     border-bottom: 2px solid black;
@@ -22,11 +24,13 @@ header{
     top: 0;
 }
 
+/*Nav laves som en flexbox med afstand mellem links*/
 nav{
     display: flex;
     gap: 25px;
 }
 
+/*Ændring af typografi*/
 nav a {
     color: #E05726;
     font-family: "segoe print", cursive;
@@ -35,6 +39,7 @@ nav a {
     font-weight: 1000;
 }
 
+/*Når musen holdes over navlinks bliver de hvide*/
 nav a:hover {
     color: white;
 }
@@ -42,11 +47,22 @@ nav a:hover {
 /*
 https://www.w3schools.com/css/css_navbar_horizontal.asp
  */
+
+/*Understreger og farver linket til den aktive side*/
 nav a.aktiv{
     color: #4a3025;
     text-decoration: underline;
 }
 
+/*
+https://www.w3schools.com/css/css_margin.asp
+https://www.w3schools.com/css/css_padding.asp
+https://www.w3schools.com/css/css_font.asp
+
+Stylingen af Om os er lavet med hjælp fra AI og tidligere undervisning.
+ */
+
+/*Fjerner margin og vælger hjemmesidens baggrund og skrifttype*/
 body {
     margin: 0;
     background-color: #E3D5BF;
@@ -54,25 +70,36 @@ body {
     color: #000000;
 }
 
+/*Skaber afstand omkring hjemmesidens sektioner*/
 main section {
     padding: 60px 10%;
 }
 
+/*Ændring af typografi*/
 main h1 {
     font-size: 48px;
     color: #E05726;
 }
 
+/*Ændring af typografi*/
 main h2 {
     font-size: 36px;
     color: #E05726;
 }
 
+/*Tilpasser tekstens størrelse og linjeafstand*/
 main p {
     font-size: 20px;
     line-height: 1.6;
 }
 
+/*
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_align-items.php
+https://www.w3schools.com/cssref/css3_pr_gap.php
+ */
+
+/*Om os-sektionen laves som en flexbox, så tekst og billede står ved siden af hinanden*/
 #om-os {
     display: flex;
     align-items: center;
@@ -81,19 +108,24 @@ main p {
     text-align: left;
 }
 
+/*Tilpasser billedets størrelse og afrunder hjørnerne*/
 #om-os img {
     width: 40%;
     border-radius: 15px;
 }
+
+/*Tilpasser baggrunden og centrerer indholdet i Nævnt i*/
 #nævnt-i {
     background-color: #4a3025;
     text-align: center;
 }
 
+/*Ændring af typografi*/
 #nævnt-i h2 {
     color: #E05726;
 }
 
+/*Medielogoerne opstilles i en flexbox med afstand mellem dem*/
 .medier {
     display: flex;
     justify-content: center;
@@ -102,23 +134,31 @@ main p {
     flex-wrap: wrap;
 }
 
+/*Giver de klikbare medielogoer en baggrund og afrundede hjørner*/
 .medier a {
     background-color: #E8D5BC;
     padding: 20px;
     border-radius: 10px;
 }
 
+/*
+https://www.w3schools.com/css/css3_object-fit.asp
+ */
+
+/*Tilpasser logoernes størrelse uden at forvrænge billederne*/
 .medier img {
     width: 200px;
     height: 80px;
     object-fit: contain;
 }
 
+/*Tilpasser faktasektionens baggrund og centrerer teksten*/
 #fakta {
     background-color: #E8D5BC;
     text-align: center;
 }
 
+/*Faktakortene opstilles ved siden af hinanden med Flexbox*/
 .fakta-container {
     display: flex;
     justify-content: center;
@@ -126,6 +166,12 @@ main p {
     flex-wrap: wrap;
 }
 
+/*
+https://www.w3schools.com/css/css3_borders.asp
+https://www.w3schools.com/cssref/css3_pr_flex.php
+ */
+
+/*Faktakortene får samme design og deler den tilgængelige plads*/
 .fakta-kort {
     background-color: #4a3025;
     padding: 30px;
@@ -133,26 +179,31 @@ main p {
     flex: 1;
 }
 
+/*Ændrer tekstfarven i faktakortene*/
 .fakta-kort p{
     color: #E8D5BC;
 }
 
+/*Ændring af typografi*/
 .fakta-kort h3 {
     font-size: 40px;
     margin: 0;
     color: #E05726;
 }
 
+/*Tilpasser kontaktsektionens baggrund og tekst*/
 .kontakt {
     background-color: #4a3025;
     color: #E8D5BC;
     text-align: center;
 }
 
+/*Ændring af typografi*/
 .kontakt h2 {
     color: #E05726;
 }
 
+/*Kontaktfelterne opstilles ved siden af hinanden med Flexbox*/
 .kontakfelt{
     text-align: center;
     display: flex;
@@ -162,6 +213,13 @@ main p {
     margin: 0;
 }
 
+/*
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/css/css3_borders.asp
+https://www.w3schools.com/css/css3_shadows_box.asp
+ */
+
+/*Kontaktboksene får samme udseende med afrundede hjørner og skygge*/
 .kontaktboxe1, .kontaktboxe2{
     display: flex;
     flex-direction: column;
@@ -175,6 +233,7 @@ main p {
     padding: 30px;
 }
 
+/*Fjerner understregning og tilpasser teksten på kontaktlinks*/
 .kontaktboxe1 a, .kontaktboxe2 a{
     font-weight: 700;
     text-decoration: none;
@@ -182,11 +241,13 @@ main p {
     text-align: center;
 }
 
+/*Tilpasser Instagram-logoets størrelse*/
 .Insta{
     width: 40px;
     height: auto;
 }
 
+/*Ligesom headeren bliver footeren lavet som en flexbox*/
 .foot{
     text-decoration: none;
     background-color: #E8D5BC;
@@ -199,40 +260,54 @@ main p {
     text-align: center;
 }
 
+/*Ændring af typografi*/
 .foot p{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 1rem;
 }
 
+/*Ændring af typografi*/
 .foot h1{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 1.5rem;
 }
 
+/*
+https://www.w3schools.com/css/css3_mediaqueries.asp
+https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+ */
+
+/*Tilpasser hjemmesiden til mindre skærme*/
 @media screen and (max-width: 768px) {
+
+    /*Placerer headerens elementer under hinanden*/
     header {
         flex-direction: column;
         padding: 10px;
         gap: 10px;
     }
 
+    /*Gør logoet mindre på mobilen*/
     .logo {
         width: 150px;
     }
 
+    /*Tilpasser placeringen af navigationslinks*/
     nav {
         justify-content: center;
         flex-wrap: wrap;
         gap: 12px;
     }
 
+    /*Gør teksten mindre og undgår linjeskift i links*/
     nav a {
         font-size: 0.9rem;
         white-space: nowrap;
     }
 
+    /*Opstiller kontaktbokse lodret*/
     .kontaktboxe{
         display: flex;
         justify-content: space-between;
@@ -241,22 +316,27 @@ main p {
         gap: 20px;
     }
 
+    /*Placerer tekst og billede under hinanden på mobilen*/
     #om-os {
         flex-direction: column;
     }
 
+    /*Tilpasser billedet til sektionens fulde bredde*/
     #om-os img {
         width: 100%;
     }
 
+    /*Placerer faktakortene under hinanden*/
     .fakta-container {
         flex-direction: column;
     }
 
+    /*Placerer medielogoerne under hinanden*/
     .medier {
         flex-direction: column;
     }
 
+    /*Placerer kontaktfelterne under hinanden*/
     .kontakfelt{
         flex-direction: column;
     }
