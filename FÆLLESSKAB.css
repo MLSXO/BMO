@@ -24,7 +24,6 @@ header{
     top: 0;
 }
 
-/*Nav laves som en flexbox med afstand mellem links*/
 nav{
     display: flex;
     gap: 25px;
@@ -47,26 +46,18 @@ nav a:hover {
 /*
 https://www.w3schools.com/css/css_navbar_horizontal.asp
  */
-
-/*Understreger og farver linket til den aktive side*/
 nav a.aktiv{
     color: #4a3025;
     text-decoration: underline;
 }
 
-/*Fjerner margin og vælger hjemmesidens baggrund og skrifttype*/
 body{
     margin: 0;
     background-color: #E3D5BF;
     font-family: "segoe print", cursive;
 }
 
-/*
-https://www.w3schools.com/css/css_align.asp
-https://www.w3schools.com/css/css_padding.asp
- */
-
-/*Tilpasser fællesskabssektionens baggrund og placering af tekst*/
+/*Tilpasser fællesskabssektionens baggrund, tekst og placering*/
 #fællesskab {
     text-align: center;
     margin: 0;
@@ -74,44 +65,37 @@ https://www.w3schools.com/css/css_padding.asp
     background-color: #4a3025;
 }
 
-/*Ændring af typografi*/
 #fællesskab h1{
     color:#E05726;
     font-size: 48px;
 }
 
-/*Ændring af typografi*/
 #fællesskab h2{
     color:#E8D5BC;
     font-size: 32px;
 }
 
-/*Tilpasser brødtekstens størrelse og farve*/
 #fællesskab p{
     font-size: 20px;
     color: #E8D5BC;
 }
 
-/*Tilpasser baggrund og afstand omkring forslagsektionen*/
 #forslag{
     background-color: #E8D5BC;
     padding: 60px 10%;
 }
 
-/*Centrerer overskriften og ændrer typografi*/
 #forslag h2{
     color: #E3D5BF;
     text-align: center;
     font-size: 36px;
 }
 
-/*
+/*Formularens CSS er lavet med hjælp fra AI.
+Supplerende referencer:
 https://www.w3schools.com/css/css_form.asp
 https://www.w3schools.com/css/css3_flexbox.asp
-https://www.w3schools.com/cssref/css3_pr_flex-direction.php
-https://www.w3schools.com/css/css3_borders.asp
-
-Formularens CSS er lavet med hjælp fra AI og tidligere undervisning.
+https://www.w3schools.com/css/css3_buttons.asp
  */
 
 /*Formularen laves som en flexbox, så felterne står under hinanden*/
@@ -126,7 +110,7 @@ Formularens CSS er lavet med hjælp fra AI og tidligere undervisning.
     margin: auto;
 }
 
-/*Tilpasser inputfelternes størrelse, kant og skrifttype*/
+/*Tilpasser formularens inputfelter og tekstfelt*/
 #form-forslag input{
     padding: 12px;
     border-radius: 8px;
@@ -135,7 +119,6 @@ Formularens CSS er lavet med hjælp fra AI og tidligere undervisning.
     border:1px solid #7D4920;
 }
 
-/*Tilpasser det større tekstfelt til brugerens forslag*/
 #form-forslag textarea{
     padding: 12px;
     border-radius: 8px;
@@ -145,19 +128,13 @@ Formularens CSS er lavet med hjælp fra AI og tidligere undervisning.
     height: 100px;
 }
 
-/*Ændring af typografi på formularens labels*/
 #form-forslag label{
     color:#E8D5BC;
     font-size: 20px;
     font-weight: 700;
 }
 
-/*
-https://www.w3schools.com/css/css3_buttons.asp
-https://www.w3schools.com/cssref/pr_class_cursor.php
- */
-
-/*Tilpasser send-knappens farve, størrelse og udseende*/
+/*Styling af send-knappen*/
 #form-forslag button{
     background-color: #E05726;
     color: white;
@@ -169,14 +146,12 @@ https://www.w3schools.com/cssref/pr_class_cursor.php
     cursor: pointer;
 }
 
-/*Tilpasser baggrunden omkring fællesskabets forslag*/
 .fællestitel{
     background-color: #4a3025;
     margin: 0;
     padding: 40px;
 }
 
-/*Ændring af typografi*/
 .fællestitel h2{
     color: #E05726;
     font-family: "segoe print", cursive;
@@ -188,7 +163,7 @@ https://www.w3schools.com/cssref/pr_class_cursor.php
 /*https://www.w3schools.com/css/css_grid_tracks.asp
 */
 
-/*Bruger CSS Grid til at opstille forslagene i tre kolonner*/
+/*Forslagene opstilles i tre kolonner ved hjælp af CSS Grid*/
 #community-forslag{
     margin: 0;
     display: grid;
@@ -197,11 +172,6 @@ https://www.w3schools.com/cssref/pr_class_cursor.php
     gap: 20px;
     padding: 30px;
 }
-
-/*
-https://www.w3schools.com/css/css3_borders.asp
-https://www.w3schools.com/css/css3_shadows_box.asp
- */
 
 /*Hvert forslag får sin egen boks med afrundede hjørner og skygge*/
 .forslag{
@@ -212,26 +182,23 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     padding: 20px;
 }
 
-/*Tilpasser afslutningssektionens baggrund og placering af tekst*/
 #afslutning{
     background-color: #E8D5BC;
     text-align: center;
     padding: 40px;
 }
 
-/*Ændring af typografi*/
 #afslutning h2{
     color: #E05726;
     font-size: 32px;
 }
 
-/*Ændring af typografi*/
 #afslutning p{
     font-size: 20px;
     color: #E8D5BC;
 }
 
-/*Styler beskeden som vises efter indsendelse af et forslag*/
+/*Styler beskeden efter indsendelse af et forslag*/
 #besked {
     color: #7D4920;
     text-align: center;
@@ -239,7 +206,6 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     font-weight: 700;
 }
 
-/*Tilpasser Instagram-logoets størrelse*/
 .Insta{
     width: 40px;
     height: auto;
@@ -258,14 +224,12 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     text-align: center;
 }
 
-/*Ændring af typografi*/
 .foot p{
     color: #E05726;
     font-family: "segoe print", cursive;
     font-size: 1rem;
 }
 
-/*Ændring af typografi*/
 .foot h1{
     color: #E05726;
     font-family: "segoe print", cursive;
@@ -273,33 +237,28 @@ https://www.w3schools.com/css/css3_shadows_box.asp
 }
 
 /*
-https://www.w3schools.com/css/css3_mediaqueries.asp
 https://www.w3schools.com/css/css_rwd_mediaqueries.asp
  */
 
 /*Tilpasser hjemmesiden til mindre skærme*/
 @media screen and (max-width: 768px) {
 
-    /*Placerer headerens elementer under hinanden*/
     header {
         flex-direction: column;
         padding: 10px;
         gap: 10px;
     }
 
-    /*Gør logoet mindre på mobilen*/
     .logo {
         width: 150px;
     }
 
-    /*Tilpasser placeringen af navigationslinks*/
     nav {
         justify-content: center;
         flex-wrap: wrap;
         gap: 12px;
     }
 
-    /*Gør teksten mindre og undgår linjeskift i links*/
     nav a {
         font-size: 0.9rem;
         white-space: nowrap;
@@ -312,7 +271,6 @@ https://www.w3schools.com/css/css_rwd_mediaqueries.asp
         grid-template-columns: repeat(2,1fr);
     }
 
-    /*Tilpasser fællesskabssektionen til mindre skærme*/
     .fællestitel{
         flex-direction: column;
         padding: 30px;
