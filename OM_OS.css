@@ -24,6 +24,7 @@ header{
     top: 0;
 }
 
+/*Nav laves også som en flexbox*/
 nav{
     display: flex;
     gap: 25px;
@@ -46,18 +47,25 @@ nav a:hover {
 /*
 https://www.w3schools.com/css/css_navbar_horizontal.asp
  */
+
+/*Understreger og farver navlinket på den aktive side*/
 nav a.aktiv{
     color: #4a3025;
     text-decoration: underline;
 }
 
-/*Stylingen af Om os er lavet med hjælp fra AI*/
+/*Tilpasser hjemmesidens baggrund og skrifttype*/
 body {
     margin: 0;
     background-color: #E3D5BF;
     font-family: "segoe print", cursive;
     color: #000000;
 }
+
+/*
+https://www.w3schools.com/css/css_padding.asp
+https://www.w3schools.com/css/css_font.asp
+ */
 
 /*Skaber afstand omkring hjemmesidens sektioner*/
 main section {
@@ -82,7 +90,8 @@ main p {
 
 /*
 https://www.w3schools.com/css/css3_flexbox.asp
-https://www.w3schools.com/css/css3_object-fit.asp
+https://www.w3schools.com/cssref/css3_pr_align-items.php
+https://www.w3schools.com/css3/css3_borders.asp
  */
 
 /*Om os-sektionen laves som en flexbox, så tekst og billede står ved siden af hinanden*/
@@ -99,6 +108,7 @@ https://www.w3schools.com/css/css3_object-fit.asp
     border-radius: 15px;
 }
 
+/*Tilpasser baggrunden og centrerer indholdet*/
 #nævnt-i {
     background-color: #4a3025;
     text-align: center;
@@ -108,7 +118,7 @@ https://www.w3schools.com/css/css3_object-fit.asp
     color: #E05726;
 }
 
-/*Medielogoerne opstilles ved siden af hinanden med flexbox*/
+/*Medielogoerne opstilles i en flexbox med afstand mellem dem*/
 .medier {
     display: flex;
     justify-content: center;
@@ -123,7 +133,11 @@ https://www.w3schools.com/css/css3_object-fit.asp
     border-radius: 10px;
 }
 
-/*Tilpasser logoernes størrelse uden at forvrænge dem*/
+/*
+https://www.w3schools.com/css/css3_object-fit.asp
+ */
+
+/*Tilpasser logoernes størrelse uden at forvrænge billederne*/
 .medier img {
     width: 200px;
     height: 80px;
@@ -135,18 +149,19 @@ https://www.w3schools.com/css/css3_object-fit.asp
     text-align: center;
 }
 
-/*Faktakortene opstilles i en flexbox*/
+/*
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_flex.php
+https://www.w3schools.com/css/css3_borders.asp
+ */
+
+/*Faktakortene opstilles ved siden af hinanden med flexbox*/
 .fakta-container {
     display: flex;
     justify-content: center;
     gap: 20px;
     flex-wrap: wrap;
 }
-
-/*
-https://www.w3schools.com/css/css3_borders.asp
-https://www.w3schools.com/css/css3_shadows_box.asp
- */
 
 /*Faktakortene får samme design og deler den tilgængelige plads*/
 .fakta-kort {
@@ -176,6 +191,13 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     color: #E05726;
 }
 
+/*
+https://www.w3schools.com/css/css3_flexbox.asp
+https://www.w3schools.com/cssref/css3_pr_flex-direction.php
+https://www.w3schools.com/css/css3_borders.asp
+https://www.w3schools.com/css/css3_shadows_box.asp
+ */
+
 /*Kontaktfelterne opstilles ved siden af hinanden med flexbox*/
 .kontakfelt{
     text-align: center;
@@ -186,7 +208,7 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     margin: 0;
 }
 
-/*Kontaktboksene får samme udseende med afrundede hjørner og skygge*/
+/*Kontaktboksene får samme design med afrundede hjørner og skygge*/
 .kontaktboxe1, .kontaktboxe2{
     display: flex;
     flex-direction: column;
@@ -225,6 +247,7 @@ https://www.w3schools.com/css/css3_shadows_box.asp
     text-align: center;
 }
 
+/*Ændring af typografi*/
 .foot p{
     color: #E05726;
     font-family: "segoe print", cursive;
@@ -239,6 +262,7 @@ https://www.w3schools.com/css/css3_shadows_box.asp
 
 /*
 https://www.w3schools.com/css/css_rwd_mediaqueries.asp
+https://www.w3schools.com/cssref/css3_pr_flex-direction.php
  */
 
 /*Tilpasser hjemmesiden til mindre skærme*/

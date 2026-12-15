@@ -91,8 +91,7 @@ body{
     font-size: 36px;
 }
 
-/*Formularens CSS er lavet med hjælp fra AI.
-Supplerende referencer:
+/*Vi har brugt AI som hjælp til opstilling og styling af formularen.
 https://www.w3schools.com/css/css_form.asp
 https://www.w3schools.com/css/css3_flexbox.asp
 https://www.w3schools.com/css/css3_buttons.asp
@@ -172,7 +171,10 @@ https://www.w3schools.com/css/css3_buttons.asp
     gap: 20px;
     padding: 30px;
 }
-
+/*
+https://www.w3schools.com/css/css3_borders.asp
+https://www.w3schools.com/css/css3_shadows_box.asp
+ */
 /*Hvert forslag får sin egen boks med afrundede hjørner og skygge*/
 .forslag{
     background-color: #E8D5BC;
